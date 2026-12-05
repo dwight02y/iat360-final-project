@@ -1,0 +1,52 @@
+{
+  "raw_rows": 6229,
+  "raw_by_source": {
+    "genz-to-english": 4926,
+    "genz-slang-pairs-1k": 903,
+    "synthetic-social-v4": 50,
+    "kaspercools-genz-dataset": 50,
+    "synthetic-everyday-v2": 50,
+    "tawfiayeasmin-gen-z-words-phrases": 50,
+    "synthetic-new-expressions-v7": 50,
+    "synthetic-work-campus-v5": 50,
+    "synthetic-shorthand-v6": 50,
+    "synthetic-gaming-v3": 50
+  },
+  "dropped_non_latin": [
+    {
+      "slang_sentence": "Hey, I'm 체크in a coffee before hustle kicks in.",
+      "source": "genz-slang-pairs-1k"
+    },
+    {
+      "slang_sentence": "I'm死ass drained today and just wanna stay in bed all day lol",
+      "source": "genz-slang-pairs-1k"
+    }
+  ],
+  "manual_fixes": 7,
+  "bro_fixed": 42,
+  "moved_to_glossary": 123,
+  "1k_near_dups_removed": 516,
+  "dedup_removed": 0,
+  "final_rows": 5588,
+  "final_by_source": {
+    "genz-to-english": 4803,
+    "genz-slang-pairs-1k": 385,
+    "synthetic-social-v4": 50,
+    "kaspercools-genz-dataset": 50,
+    "synthetic-everyday-v2": 50,
+    "tawfiayeasmin-gen-z-words-phrases": 50,
+    "synthetic-new-expressions-v7": 50,
+    "synthetic-work-campus-v5": 50,
+    "synthetic-shorthand-v6": 50,
+    "synthetic-gaming-v3": 50
+  },
+  "final_by_category": {
+    "general": 5288,
+    "social_media": 50,
+    "everyday": 50,
+    "new_expressions": 50,
+    "campus_work": 50,
+    "texting_shorthand": 50,
+    "gaming": 50
+  }
+}

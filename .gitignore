@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+
+embeddings_*.npy
+
+.env
+.streamlit/secrets.toml
+
+results*.csv
+metrics.json
+
+# Raw source datasets. rag_index.csv is the cleaned version the app uses.
+csv/
+
+.vscode/
+.DS_Store
+Thumbs.db
