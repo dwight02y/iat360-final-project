@@ -1,0 +1,81 @@
+{
+  "no_rag": {
+    "overall": {
+      "n": 118,
+      "BLEU": 45.11,
+      "chrF": 65.17
+    },
+    "by_category": {
+      "campus_work": {
+        "n": 20,
+        "BLEU": 48.75,
+        "chrF": 68.43
+      },
+      "edge_cases": {
+        "n": 18,
+        "BLEU": 43.05,
+        "chrF": 67.68
+      },
+      "everyday": {
+        "n": 20,
+        "BLEU": 48.82,
+        "chrF": 66.65
+      },
+      "gaming": {
+        "n": 20,
+        "BLEU": 29.58,
+        "chrF": 54.82
+      },
+      "social_media": {
+        "n": 20,
+        "BLEU": 40.91,
+        "chrF": 61.46
+      },
+      "texting_shorthand": {
+        "n": 20,
+        "BLEU": 64.08,
+        "chrF": 79.48
+      }
+    }
+  },
+  "rag": {
+    "overall": {
+      "n": 118,
+      "BLEU": 48.09,
+      "chrF": 66.62
+    },
+    "by_category": {
+      "campus_work": {
+        "n": 20,
+        "BLEU": 46.89,
+        "chrF": 66.77
+      },
+      "edge_cases": {
+        "n": 18,
+        "BLEU": 41.77,
+        "chrF": 66.45
+      },
+      "everyday": {
+        "n": 20,
+        "BLEU": 46.43,
+        "chrF": 63.58
+      },
+      "gaming": {
+        "n": 20,
+        "BLEU": 39.25,
+        "chrF": 61.34
+      },
+      "social_media": {
+        "n": 20,
+        "BLEU": 48.86,
+        "chrF": 66.67
+      },
+      "texting_shorthand": {
+        "n": 20,
+        "BLEU": 69.56,
+        "chrF": 81.15
+      }
+    }
+  },
+  "leakage_warnings": 0
+}

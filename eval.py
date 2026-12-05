@@ -1,6 +1,6 @@
 """Run the test set through the chatbot and produce a scoring sheet + automatic metrics.
 
-Test CSV columns:  id, category, slang_sentence, reference
+Test CSV columns:  id, category, slang_sentence, reference [, note]
   (several CSV files can be given, e.g. one per team member: tests/*.csv)
   (reference = your own standard-English translation; leave it empty if you
    only want manual scoring)
@@ -73,6 +73,9 @@ def main():
     if "reference" not in test:
         test["reference"] = ""
     test["reference"] = test["reference"].fillna("")
+    if "note" not in test:
+        test["note"] = ""
+    test["note"] = test["note"].fillna("")
 
     leaks = leakage_check(test)
     if leaks:
@@ -88,7 +91,7 @@ def main():
             res = run_one(t.slang_sentence, k, args.sleep)
             rows.append({
                 "id": t.id, "category": t.category, "mode": mode,
-                "input": t.slang_sentence, "reference": t.reference,
+                "input": t.slang_sentence, "reference": t.reference, "note": t.note,
                 "output": res["translation"] or res["error"], "slang_explained": res["slang"],
                 "top_similarity": round(res["examples"][0]["score"], 3) if res["examples"] else "",
                 "refused": res["refused"],
